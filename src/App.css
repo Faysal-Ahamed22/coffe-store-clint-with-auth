@@ -1,0 +1,6 @@
+.hero-card {
+	background:
+		radial-gradient(circle at 12% 10%, rgba(252, 211, 77, 0.3), transparent 36%),
+		radial-gradient(circle at 88% 88%, rgba(249, 115, 22, 0.2), transparent 38%),
+		linear-gradient(145deg, #fff8ed 0%, #ffe8cf 45%, #ffd9a8 100%);
+}
